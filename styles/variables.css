@@ -1,4 +1,17 @@
-/*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
-*/
+:root {
+  color-scheme: dark;
+  --page-background-color: #000028;
+  --page-background-image: url("../images/cover-image-dark.png");
+  --text-color: #f1b2ce;
+  --accent-color: #ff0070;
+  --title-color: #db00ff;
+  --title-decor-text: #000028;
+  --footer-shadow-color: #ff0070;
+  --theme-menu-color: #ff0070;
+  --theme-menu-hover-color: rgb(255 0 112 / 40%);
+  --rec-display: flex;
+  --page-padding: 10px;
+  --section-spacing: 50px;
+  --section-gap: 20px;
+  --title-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+}
